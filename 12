@@ -1,0 +1,20 @@
+import java.util.Scanner;
+class Main {
+    public static void main(String[] args) {
+     Scanner sc = new Scanner(System.in);
+       String S = sc.nextLine();
+       String R = "";
+        int i = 0;
+       while(i < S.length()){
+          int ch = S.charAt(i);
+          if(ch >= 48 && ch <= 57){
+             R = R + (char)ch;
+          }
+          else{
+             //R = R + (char)ch;
+          }
+          i = i+1;
+          }
+       System.out.println(R);
+       }
+    }
